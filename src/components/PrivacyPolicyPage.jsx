@@ -1,3 +1,4 @@
+import SEO from './SEO';
 const sections = [
   {
     title: 'Information We Collect',
@@ -40,6 +41,7 @@ const sections = [
 export default function PrivacyPolicyPage() {
   return (
     <div className="bg-white">
+      <SEO title="Privacy Policy" description="Learn how Tradvio AI collects, uses, and protects your personal information. Your privacy is important to us." />
       {/* Hero */}
       <section className="bg-brand-primary py-16 md:py-24 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.05]"

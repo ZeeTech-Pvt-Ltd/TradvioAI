@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useModal } from '../ModalContext';
+import SEO from './SEO';
 
 const pillars = [
   { title: 'Partnership Approach', desc: 'We work closely with you to foster a collaborative environment, ensuring your success is our priority.' },
@@ -13,6 +14,7 @@ export default function AboutPage() {
 
   return (
     <div className="bg-white">
+      <SEO title="About Us" description="At Tradvio AI, we are on a mission to make advanced artificial intelligence practical, accessible, and transformative for businesses and traders around the world." />
       {/* Hero */}
       <section className="bg-brand-primary py-16 md:py-24 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]"

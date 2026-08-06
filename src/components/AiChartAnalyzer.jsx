@@ -1,3 +1,4 @@
+import SEO from './SEO';
 import { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { useModal } from '../ModalContext';
@@ -19,6 +20,7 @@ export default function AiChartAnalyzer() {
 
   return (
     <div className="bg-white">
+      <SEO title="AI Chart Analyzer" description="Upload a chart screenshot and get AI-powered technical analysis. Detect trends, support, resistance, patterns and more." />
       {/* Hero */}
       <section className="bg-brand-primary py-14 md:py-20 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'radial-gradient(circle, #fff 1px, transparent 1px)', backgroundSize: '30px 30px' }} />

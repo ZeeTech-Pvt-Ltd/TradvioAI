@@ -1,3 +1,4 @@
+import SEO from './SEO';
 const sections = [
   {
     title: 'No Financial Advice',
@@ -32,6 +33,7 @@ const sections = [
 export default function DisclaimerPage() {
   return (
     <div className="bg-white">
+      <SEO title="Disclaimer" description="Read the full disclaimer for Tradvio AI. Understand the risks, limitations, and responsibilities involved in AI-powered trading." />
       {/* Hero */}
       <section className="bg-brand-primary py-16 md:py-24 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.05]"

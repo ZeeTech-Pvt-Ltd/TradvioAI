@@ -1,3 +1,4 @@
+import SEO from './SEO';
 import { useState } from 'react';
 import { useModal } from '../ModalContext';
 
@@ -38,6 +39,7 @@ export default function Backtesting() {
 
   return (
     <div className="bg-white">
+      <SEO title="Strategy Backtesting" description="Test your trading strategies against historical market data. Review net return, drawdown, win rate, and profit factor before trading." />
       <section className="bg-brand-primary py-14 md:py-20 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'radial-gradient(circle, #fff 1px, transparent 1px)', backgroundSize: '30px 30px' }} />
         <div className="max-w-3xl mx-auto px-5 relative z-10">

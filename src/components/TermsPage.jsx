@@ -1,3 +1,4 @@
+import SEO from './SEO';
 const sections = [
   {
     title: 'Acceptance of Terms',
@@ -40,6 +41,7 @@ const sections = [
 export default function TermsPage() {
   return (
     <div className="bg-white">
+      <SEO title="Terms &amp; Conditions" description="Read the Terms and Conditions for using Tradvio AI. By using our services, you agree to these terms." />
       {/* Hero */}
       <section className="bg-brand-primary py-16 md:py-24 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.05]"

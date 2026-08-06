@@ -1,9 +1,11 @@
+import SEO from './SEO';
 import { Link } from 'react-router-dom';
 import { blogPosts } from '../data/blogPosts';
 
 export default function BlogPage() {
   return (
     <div className="bg-white">
+      <SEO title="Blog" description="Expert insights, trading strategies, and the latest updates in AI-powered trading from the Tradvio AI team." />
       {/* Hero */}
       <section className="bg-brand-primary py-16 md:py-24 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]"

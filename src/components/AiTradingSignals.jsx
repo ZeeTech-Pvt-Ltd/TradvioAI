@@ -1,3 +1,4 @@
+import SEO from './SEO';
 import { useModal } from '../ModalContext';
 
 const activeSignals = [
@@ -17,6 +18,7 @@ export default function AiTradingSignals() {
 
   return (
     <div className="bg-white">
+      <SEO title="AI Trading Signals" description="Get AI-generated trading signals with entry areas, targets, invalidation levels, risk context, and confidence ratings." />
       {/* Hero */}
       <section className="bg-brand-primary py-14 md:py-20 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'radial-gradient(circle, #fff 1px, transparent 1px)', backgroundSize: '30px 30px' }} />

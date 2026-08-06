@@ -1,3 +1,4 @@
+import SEO from './SEO';
 import { useModal } from '../ModalContext';
 
 const plans = [
@@ -65,6 +66,7 @@ export default function PricingPage() {
 
   return (
     <div className="bg-white">
+      <SEO title="Pricing" description="Simple, transparent pricing for Tradvio AI. Choose the plan that fits your trading style. No hidden fees. Cancel anytime." />
       {/* Hero */}
       <section className="bg-brand-primary py-16 md:py-24 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]"

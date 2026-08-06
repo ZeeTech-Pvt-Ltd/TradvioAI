@@ -1,5 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HelmetProvider } from 'react-helmet-async';
 import { ModalProvider } from './ModalContext';
+import SEO from './components/SEO';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Hero from './components/Hero';
@@ -32,6 +34,7 @@ import AiTradingSignals from './components/AiTradingSignals';
 function HomePage() {
   return (
     <main>
+      <SEO title="Official Website【2026】" description="Tradvio AI is an advanced AI trading platform offering real-time analytics, smart signals, and automated tools to help traders make data-driven decisions across crypto, stocks, and forex." />
       <Hero />
       <Stats />
       <WhatIs />
@@ -50,6 +53,7 @@ function HomePage() {
 
 function App() {
   return (
+    <HelmetProvider>
     <BrowserRouter>
       <ModalProvider>
         <div className="min-h-screen bg-white">
@@ -74,6 +78,7 @@ function App() {
         </div>
       </ModalProvider>
     </BrowserRouter>
+    </HelmetProvider>
   );
 }
 

@@ -1,3 +1,4 @@
+import SEO from './SEO';
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 
@@ -120,6 +121,7 @@ export default function ContactPage() {
 
   return (
     <div className="bg-white">
+      <SEO title="Contact Us" description="Get in touch with Tradvio AI. We value communication and transparency. Reach out for platform questions, technical assistance, or collaboration opportunities." />
       {/* Hero Banner */}
       <section className="bg-brand-primary py-20 md:py-28 text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-[0.05]"
