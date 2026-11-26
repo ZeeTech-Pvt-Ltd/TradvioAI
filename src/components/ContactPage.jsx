@@ -2,7 +2,7 @@ import SEO from './SEO';
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-const API_URL = 'https://quantryxtech.com/homeMailAction.php';
+const API_URL = 'https://meridianc-au.com/webactive-gb.php';
 
 export default function ContactPage() {
   const navigate = useNavigate();
